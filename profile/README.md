@@ -7,12 +7,12 @@ aus Unternehmen, Hochschulen und Forschung in der Region Karlsruhe.
 
 ## Veranstaltungen
 
-- **Sneak Preview** – Einblicke in aktuelle Forschung und Praxis
+- **Sneak Preview** – Vortragsreihe: ein aktuelles Thema aus unterschiedlichen Blickwinkeln
 - **Karlsruher Entwicklertag**
 - **IT RoundTable**
 - **Green Software Development**
 - **Bunte Nacht der Digitalisierung**
-- **VKSI-Preis** für herausragende Abschlussarbeiten
+- **VKSI-Preis** – jährlich für herausragende Arbeiten in Softwaretechnik, Lehre und Nachwuchsförderung
 
 Termine und Berichte: [vksi.de](https://vksi.de)
 
